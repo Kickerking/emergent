@@ -15,6 +15,7 @@ export const IMG = {
   beachPalms: U("1505228395891-9a51e7e86bf6", 1600),
 
   // Portrait / leadership
+  jabir: "/images/jabir-hero.webp",
   portrait: U("1560250097-0b93528c311a", 1400),
   portraitAlt: "https://images.pexels.com/photos/12791665/pexels-photo-12791665.jpeg?auto=compress&cs=tinysrgb&w=1400",
   office: U("1497215728101-856f4ea42174", 1600),

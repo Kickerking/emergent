@@ -7,7 +7,7 @@ import { ChevronRight } from "lucide-react";
  * Cinematic hero for interior pages: full-bleed image, gentle parallax,
  * dark gradient for legible text, eyebrow + title + lead + breadcrumb.
  */
-export default function PageHero({ image, eyebrow, title, lead, breadcrumb = [] }) {
+export default function PageHero({ image, eyebrow, title, lead, breadcrumb = [], objectPosition = "center" }) {
   const ref = useRef(null);
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
@@ -24,6 +24,7 @@ export default function PageHero({ image, eyebrow, title, lead, breadcrumb = [] 
         <img
           src={image}
           alt={title}
+          style={{ objectPosition }}
           className="h-full w-full object-cover"
           loading="eager"
         />

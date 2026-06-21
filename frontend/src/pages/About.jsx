@@ -33,7 +33,8 @@ export default function About() {
         description="The biography, leadership philosophy and family legacy of Abdulla Jabir — and the timeline of a four-decade journey."
       />
       <PageHero
-        image={IMG.portrait}
+        image={IMG.jabir}
+        objectPosition="center 22%"
         eyebrow="About"
         title="A life of building and belief"
         lead="The journey of a Maldivian entrepreneur and public servant — told through biography, philosophy, legacy and the milestones that shaped a nation's tourism."
@@ -72,7 +73,7 @@ export default function About() {
           </Reveal>
           <Reveal delay={0.1}>
             <div className="relative aspect-[3/4] overflow-hidden rounded-sm">
-              <img src={IMG.portraitAlt} alt="Abdulla Jabir" className="h-full w-full object-cover" loading="lazy" />
+              <img src={IMG.villaWater} alt="J Resort Alidhoo water villas" className="h-full w-full object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/50 to-transparent" />
             </div>
           </Reveal>

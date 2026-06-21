@@ -10,14 +10,14 @@ export const GALLERY_CATEGORIES = [
 ];
 
 export const GALLERY = [
-  { id: "g1", src: IMG.portrait, category: "portraits", caption: "Professional portrait", location: "Malé" },
+  { id: "g1", src: IMG.jabir, category: "portraits", caption: "Professional portrait", location: "Malé" },
   { id: "g2", src: IMG.villaWater, category: "properties", caption: "J Resort Alidhoo — water villas", location: "Haa Alif Atoll" },
   { id: "g3", src: IMG.aerialSandbank, category: "properties", caption: "Aerial sandbank", location: "Maldives" },
   { id: "g4", src: IMG.boardroom, category: "business", caption: "Business engagement", location: "Malé" },
   { id: "g5", src: IMG.community, category: "community", caption: "Community gathering", location: "Kaashidhoo" },
   { id: "g6", src: IMG.resortPool, category: "properties", caption: "Resort facilities", location: "Maldives" },
   { id: "g7", src: IMG.yacht, category: "business", caption: "Safari fleet operations", location: "At sea" },
-  { id: "g8", src: IMG.portraitAlt, category: "portraits", caption: "Formal portrait", location: "Studio" },
+  { id: "g8", src: IMG.office, category: "business", caption: "In the office", location: "Malé" },
   { id: "g9", src: IMG.crops, category: "properties", caption: "Hondaidhoo agriculture", location: "Haa Dhaalu Atoll" },
   { id: "g10", src: IMG.dining, category: "events", caption: "Hospitality experience", location: "Resort" },
   { id: "g11", src: IMG.beachPalms, category: "properties", caption: "Island landscape", location: "Maldives" },

@@ -27,13 +27,13 @@ export default function HomeHero() {
     <section ref={ref} className="relative h-[100svh] min-h-[640px] w-full overflow-hidden bg-ink" data-testid="home-hero">
       <motion.div style={{ y, scale }} className="absolute inset-0">
         <img
-          src={IMG.heroVilla}
-          alt="Aerial view of luxury overwater villas in the Maldives"
-          className="h-full w-full object-cover"
+          src={IMG.jabir}
+          alt="Portrait of Abdulla Jabir"
+          className="h-full w-full object-cover object-[78%_center] md:object-center"
         />
       </motion.div>
-      <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/40 to-ink" />
-      <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-transparent to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/60 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/5 to-ink/35" />
 
       <motion.div
         style={{ y: textY, opacity }}

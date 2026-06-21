@@ -48,9 +48,9 @@ export default function Home() {
             <div className="relative">
               <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
                 <img
-                  src={IMG.portrait}
+                  src={IMG.jabir}
                   alt="Portrait of Abdulla Jabir"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover object-[78%_center]"
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/40 to-transparent" />
