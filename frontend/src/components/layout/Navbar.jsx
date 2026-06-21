@@ -43,7 +43,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden lg:flex items-center gap-7" aria-label="Primary">
+          <nav className="hidden lg:flex items-center gap-7 lg:ml-auto" aria-label="Primary">
             {NAV.map((item) => (
               <div
                 key={item.label}
