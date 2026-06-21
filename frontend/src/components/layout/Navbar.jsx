@@ -40,12 +40,6 @@ export default function Navbar() {
             <span className="flex h-10 w-10 items-center justify-center rounded-full border border-gold/40 font-serif text-lg text-gold transition-colors group-hover:bg-gold group-hover:text-ink">
               AJ
             </span>
-            <span className="hidden sm:flex flex-col leading-none">
-              <span className="font-serif text-lg tracking-wide text-sand">Abdulla Jabir</span>
-              <span className="text-[0.6rem] uppercase tracking-[0.28em] text-mist">
-                Entrepreneur · Maldives
-              </span>
-            </span>
           </Link>
 
           {/* Desktop nav */}

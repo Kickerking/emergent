@@ -23,7 +23,7 @@ export const NAV = [
     ],
   },
   {
-    label: "Island Holdings",
+    label: "Islands",
     to: "/islands",
     children: [
       { label: "Interactive Map", to: "/islands#map" },
@@ -33,7 +33,7 @@ export const NAV = [
     ],
   },
   {
-    label: "The Vindication",
+    label: "Vindication",
     to: "/vindication",
     children: [
       { label: "The Story", to: "/vindication#story" },
