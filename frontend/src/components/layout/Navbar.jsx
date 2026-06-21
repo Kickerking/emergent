@@ -3,7 +3,6 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { NAV } from "@/data/site";
-import { useLanguage } from "@/context/LanguageContext";
 import { CTALink } from "@/components/common/Buttons";
 
 export default function Navbar() {
@@ -11,7 +10,6 @@ export default function Navbar() {
   const [openMenu, setOpenMenu] = useState(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSection, setMobileSection] = useState(null);
-  const { lang, setLang } = useLanguage();
   const location = useLocation();
 
   useEffect(() => {
@@ -75,27 +73,7 @@ export default function Navbar() {
           </nav>
 
           <div className="flex items-center gap-4">
-            {/* Language toggle */}
-            <div className="hidden md:flex items-center rounded-full border border-sand/15 text-[0.65rem] uppercase tracking-widest">
-              <button
-                onClick={() => setLang("en")}
-                data-testid="lang-en"
-                className={`px-3 py-1.5 rounded-full transition-colors ${
-                  lang === "en" ? "bg-gold text-ink" : "text-mist hover:text-sand"
-                }`}
-              >
-                EN
-              </button>
-              <button
-                onClick={() => setLang("dv")}
-                data-testid="lang-dv"
-                className={`px-3 py-1.5 rounded-full transition-colors ${
-                  lang === "dv" ? "bg-gold text-ink" : "text-mist hover:text-sand"
-                }`}
-              >
-                ދ
-              </button>
-            </div>
+            {/* Language toggle removed */}
 
             <div className="hidden lg:block">
               <CTALink to="/contact" variant="outline" arrow={false} data-testid="nav-contact-cta">
