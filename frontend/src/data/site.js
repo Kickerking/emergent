@@ -75,7 +75,7 @@ export const NAV = [
 
 export const PROFILE = {
   name: "Abdulla Jabir",
-  title: "Entrepreneur · Resort Developer · Public Servant",
+  title: "Entrepreneur · Developer · Statesman",
   shortBio:
     "A leading figure in Maldivian tourism and development, Abdulla Jabir has spent four decades building enterprises across hospitality, maritime tourism and agriculture — while serving his country in public office.",
   email: "office@abdullajabir.com",

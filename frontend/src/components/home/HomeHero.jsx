@@ -29,11 +29,13 @@ export default function HomeHero() {
         <img
           src={IMG.jabir}
           alt="Portrait of Abdulla Jabir"
-          className="h-full w-full object-cover object-[78%_center] md:object-center"
+          className="h-full w-full object-cover object-[82%_22%] md:object-[center_22%]"
         />
       </motion.div>
-      <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/60 to-transparent" />
-      <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/5 to-ink/35" />
+      {/* Left scrim only — keeps the headline legible while leaving the portrait clear and unfiltered */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_right,#050B14_0%,rgba(5,11,20,0.82)_32%,transparent_52%)]" />
+      {/* Subtle top scrim purely for navbar legibility */}
+      <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-ink/55 to-transparent" />
 
       <motion.div
         style={{ y: textY, opacity }}
@@ -42,7 +44,7 @@ export default function HomeHero() {
         <div className="lux-container">
           <motion.div variants={container} initial="hidden" animate="visible" className="max-w-3xl">
             <motion.span variants={child} className="eyebrow block">
-              Entrepreneur · Resort Developer · Public Servant
+              Entrepreneur · Developer · Statesman
             </motion.span>
             <motion.h1
               variants={child}
