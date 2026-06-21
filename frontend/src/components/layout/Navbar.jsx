@@ -64,16 +64,22 @@ export default function Navbar() {
                 </NavLink>
               </div>
             ))}
+            <NavLink
+              to="/contact"
+              data-testid="nav-contact"
+              onMouseEnter={() => setOpenMenu(null)}
+              className={({ isActive }) =>
+                `text-[0.72rem] uppercase tracking-[0.16em] transition-colors duration-300 ${
+                  isActive ? "text-gold" : "text-sand/80 hover:text-gold"
+                }`
+              }
+            >
+              Contact
+            </NavLink>
           </nav>
 
           <div className="flex items-center gap-4">
             {/* Language toggle removed */}
-
-            <div className="hidden lg:block">
-              <CTALink to="/contact" variant="outline" arrow={false} data-testid="nav-contact-cta">
-                Get in Touch
-              </CTALink>
-            </div>
 
             <button
               className="lg:hidden flex h-10 w-10 items-center justify-center text-sand"
@@ -191,7 +197,7 @@ export default function Navbar() {
               ))}
               <div className="mt-8">
                 <CTALink to="/contact" variant="gold">
-                  Get in Touch
+                  Contact
                 </CTALink>
               </div>
             </nav>
